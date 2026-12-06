@@ -1,3 +1,5 @@
-{"updated":"2026-12-04T23:07:30Z",
-"ci":[],
+{"updated":"2026-12-06T21:48:30Z",
+"ci":[
+{"id":47705660318,"at":"2026-12-06T21:43:35Z","sha":"133044f1c","title":"mirror: main lleva codigo + tweak jellytv (build-7)","pr":null,"jobs":{"host python/shell/C gates":233,"host unit tests (default features)":223,"cross-build (armv7) + artifact assertions":278,"host unit tests (hostsim)":207,"host lint + type-checks":161,"host checks (NOT a device gate)":5}}
+],
 "sim":[]}
